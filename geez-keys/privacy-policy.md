@@ -1,0 +1,46 @@
+# Ge'ez Keys Privacy Policy
+
+*Effective 1 December 2026 · App package `com.geezkeys`*
+
+Ge'ez Keys is a keyboard for typing Amharic and other Ge'ez-script languages, with English, emoji, word suggestions, a clipboard and a number pad. This policy explains what the app does with your information: nothing leaves your phone.
+
+## Information we collect
+
+None. Ge'ez Keys does not collect, store on a server, share or sell any personal or device information. It has no account, no ads, no analytics and no tracking, and it does not request internet access.
+
+## What you type
+
+Like every Android keyboard, Ge'ez Keys receives the keys you press so it can turn them into Ge'ez letters and suggest words. This happens on your phone, moment by moment. What you type is never sent anywhere, and the app does not keep a record of it. Word suggestions come from word lists built into the app; the keyboard does not learn or save the words you type.
+
+## Information kept on your phone
+
+- **Settings** (theme, appearance, font, number row, sub keys, suggestions, auto-capitalization, vibration and sound).
+- **Clipboard history:** the last 20 pieces of text you copied, so you can paste them again. Text that an app marks as sensitive, such as a copied password, is not saved. You can remove one item with a long press or clear them all.
+- **Recent emoji** you have used.
+
+These never leave your device and are deleted when you uninstall the app.
+
+## Contacts (optional)
+
+If you turn on **Suggest contact names**, the app asks for permission to read your contacts and uses only their names to suggest them while you type. The names are read on your phone and never stored separately, copied off the device or shared. You can turn this off at any time, or remove the permission in your phone's settings.
+
+## Password managers
+
+On Android 11 and later, your phone's password manager can show saved logins in the keyboard's toolbar. Those suggestions are drawn by your password manager; Ge'ez Keys does not see, read or store the saved passwords.
+
+## Permissions
+
+- **Contacts:** only if you turn on contact name suggestions, as described above.
+- **Vibrate:** for the short buzz on each key press, if you leave it on.
+
+## Children
+
+Ge'ez Keys collects no information from anyone, including children.
+
+## Changes
+
+If this policy changes, the new version will be posted on this page with a new effective date.
+
+## Contact
+
+Questions about this policy: [mikiyasegaye@gmail.com](mailto:mikiyasegaye@gmail.com)
